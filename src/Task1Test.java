@@ -1,5 +1,5 @@
 // Main class to test all ticket list operations and edge cases
-public class Main {
+public class Task1Test {
     public static void main(String[] args) {
         // Creating a empty ticket list
         TicketList list = new TicketList();
