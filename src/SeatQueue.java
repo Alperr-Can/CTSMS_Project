@@ -34,8 +34,8 @@ public class SeatQueue {
     public SeatRequest dequeue() {
         // If queue is empty
         if (isEmpty()) {
-            // return "SeatQueue is empty"
-            System.out.println("SeatQueue is empty");
+            // return "Seat Queue is empty"
+            System.out.println("Seat Queue is empty");
             return null;
         }
         // Store previous head and change head one node after
