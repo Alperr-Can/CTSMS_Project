@@ -1,9 +1,10 @@
+// Represents a single ticket cancellation record
 public class CancellationRecord {
-    private int ticketId_;
-    private String customerName_;
-    private long cancellationTime_;
+    private int ticketId_;   // ID of the canceled ticket
+    private String customerName_;   // name of the customer who canceled
+    private long cancellationTime_;   // timestamp of when it was canceled
 
-    // Constructor
+    // Constructor to set all fields for a record
     public CancellationRecord(int ticketId, String customerName, long cancellationTime) {
         ticketId_ = ticketId;
         customerName_ = customerName;
@@ -11,9 +12,9 @@ public class CancellationRecord {
     }
 
     // Getters
-    public int getTicketId_() { return ticketId_; }
-    public String getCustomerName_() { return customerName_; }
-    public long getCancellationTime_() { return cancellationTime_; }
+    public int getTicketId() { return ticketId_; }
+    public String getCustomerName() { return customerName_; }
+    public long getCancellationTime() { return cancellationTime_; }
 
     // Returns record details
     @Override
