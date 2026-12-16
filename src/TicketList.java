@@ -1,6 +1,6 @@
-// Manages the ticket reservations using a singly linked list
+// manages the ticket reservations
 public class TicketList {
-    private TicketNode head;   // points to the first node in the list
+    private TicketNode head;   // first node in the list
 
     public TicketList() {
         head = null;
@@ -13,14 +13,14 @@ public class TicketList {
 
     // a function for print the every ticket in ticket list
     public void printList() {
-        TicketNode currNode = head;   // starting from the first node
+        TicketNode currNode = head;   // initializing first node
 
         System.out.println("\n  Ticket List: ");
         System.out.println("----------------");
         // The loop until we reach the end of the list
         while (currNode != null) {
-            System.out.println(currNode.ticketData_);
-            currNode = currNode.next_;   // moving to the next node
+            System.out.println(currNode.ticketData);
+            currNode = currNode.next;   // moving to the next node
         }
     }
 
@@ -29,7 +29,7 @@ public class TicketList {
         // creating a new node which is new ticket
         TicketNode newNode = new TicketNode(newTicketData);
 
-        newNode.next_ = head;   // link the new node to the old first node
+        newNode.next = head;   // link the new node to the old first node
         head = newNode;       // making the new node the new head
     }
 
@@ -45,24 +45,24 @@ public class TicketList {
         TicketNode currNode = head, prev = null;
 
         // The case where the head node holds the ticket ID that have to be deleted
-        if (currNode != null && currNode.ticketData_.getTicketId() == id) {
-            head = currNode.next_;   // moving head to the second node, dropping the first one
-            System.out.println(currNode.ticketData_ + " deleted successfully");
+        if (currNode != null && currNode.ticketData.getTicketId() == id) {
+            head = currNode.next;   // moving head to the second node, dropping the first one
+            System.out.println(currNode.ticketData + " deleted successfully");
             return;
         }
 
         // The case where search through the list until we find the ID or reach to the end
-        while (currNode != null && currNode.ticketData_.getTicketId() != id) {
+        while (currNode != null && currNode.ticketData.getTicketId() != id) {
             prev = currNode;   // saving current node as previous
-            currNode = currNode.next_;   // moving forward to the next node
+            currNode = currNode.next;   // moving forward to the next node
         }
 
         if (currNode != null) {
-            prev.next_ = currNode.next_;
-            System.out.println(currNode.ticketData_ + " deleted successfully");
+            prev.next = currNode.next;
+            System.out.println(currNode.ticketData + " deleted successfully");
         } else {
             // Reaching to the end without finding the ID
-            System.out.println("Ticket with ID " + id + " not found");
+            System.out.println("Ticket with ID " + id + " not founded");
         }
 
     }
@@ -73,11 +73,11 @@ public class TicketList {
 
         // Checking each node one by one until the end
         while (currNode != null) {
-            if (currNode.ticketData_.getTicketId() == id) {
-                System.out.println(currNode.ticketData_ + " found successfully");
-                return currNode.ticketData_;   // If ID matches return the ticket
+            if (currNode.ticketData.getTicketId() == id) {
+                System.out.println(currNode.ticketData + " found successfully");
+                return currNode.ticketData;   // If ID matches return the ticket
             }
-            currNode = currNode.next_;   // Moving to the next node
+            currNode = currNode.next;   // Moving to the next node
         }
         // ID is not in the list
         System.out.println("Ticket with ID " + id + " not found");

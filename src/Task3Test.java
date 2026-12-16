@@ -1,10 +1,10 @@
-// Test class to check CancellationStack LIFO behavior, peek, pop, and empty stack edge cases
+// main class to check CancellationStack LIFO behavior, peek, pop, and empty stack edge cases
 public class Task3Test {
     public static void main(String[] args) {
         // Create an empty cancellation stack
         CancellationStack stack = new CancellationStack();
 
-        // Push 5 sample cancellation records
+        // Pushing 5 sample cancellation records
         stack.push(new CancellationRecord(1, "Ali", 100L));
         stack.push(new CancellationRecord(2, "Veli", 200L));
         stack.push(new CancellationRecord(3, "Ayse", 300L));
@@ -16,11 +16,11 @@ public class Task3Test {
         System.out.println("Stack: ");
         stack.printStack();
 
-        // Test peek: should show ID 5 without changing the stack size
+        // This test should show ID 5 without changing the stack size
         System.out.println("\nPeek: " + stack.peek());
         System.out.println("Size after peek: " + stack.size());
 
-        // Test pop twice: should remove ID 5 then ID 4 (LIFO order)
+        // Testing popping twice: should remove ID 5 then ID 4 (LIFO order)
         System.out.println("\nPop 1: " + stack.pop());
         System.out.println("Pop 2: " + stack.pop());
         System.out.println("\nSize after 2 pops: " + stack.size());

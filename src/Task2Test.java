@@ -1,10 +1,10 @@
 // Test class to check SeatQueue FIFO behavior, size tracking, and empty queue edge case
 public class Task2Test {
     public static void main(String[] args) {
-        // Create an empty seat queue
+        // Createing an empty seat queue
         SeatQueue queue = new SeatQueue();
 
-        // Add 8 sample seat requests to the queue
+        // Adding 8 sample seat requests to the queue
         queue.enqueue(new SeatRequest(1001, 1000L, "Inception"));
         queue.enqueue(new SeatRequest(1002, 2000L, "Interstellar"));
         queue.enqueue(new SeatRequest(1003, 3000L, "The Dark Knight"));

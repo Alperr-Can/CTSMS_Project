@@ -1,29 +1,29 @@
 // Represents a single movie ticket and holds all reservation info
 public class Ticket {
-    private int ticketId_;   // unique ID for each ticket
-    private String customerName_;   // name of the person who bought the ticket
-    private String movieName_;   // name of the movie
+    private int ticketId;   // unique ID for each ticket
+    private String costumerName;   // name of the person who bought the ticket
+    private String movieName;   // name of the movie
     private String seatNumber_;   // seat code like "A21"
     private String showTime_;   // 24-hour format time like "18:30"
 
     // Constructor
     public Ticket(int ticketId, String customerName, String movieName, String seatNumber, String showTime){
-        this.ticketId_ = ticketId;
-        this.customerName_ = customerName;
-        this.movieName_ = movieName;
+        this.ticketId = ticketId;
+        this.costumerName = customerName;
+        this.movieName = movieName;
         this.seatNumber_ = seatNumber;
         this.showTime_ = showTime;
     }
 
     // Getters
     public int getTicketId(){
-        return this.ticketId_;
+        return this.ticketId;
     }
     public String getCustomerName(){
-        return this.customerName_;
+        return this.costumerName;
     }
     public String getMovieName(){
-        return this.movieName_;
+        return this.movieName;
     }
     public String getSeatNumber(){
         return this.seatNumber_;
@@ -35,9 +35,9 @@ public class Ticket {
     @Override
     public String toString() {
         return "Ticket { " +
-                "Ticket ID: " + ticketId_ +
-                ", Customer Name: '" + customerName_ + '\'' +
-                ", Movie Name: '" + movieName_ + '\'' +
+                "Ticket ID: " + ticketId +
+                ", Customer Name: '" + costumerName + '\'' +
+                ", Movie Name: '" + movieName + '\'' +
                 ", Seat Number: '" + seatNumber_ + '\'' +
                 ", Movie Time: '" + showTime_ + '\'' +
                 " }";
