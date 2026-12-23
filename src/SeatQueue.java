@@ -2,10 +2,10 @@
 public class SeatQueue {
     private RequestNode head;   // front of the queue
     private RequestNode tail;   // back of the queue
-    private int size_;   // keeps track of how many requests are in the queue
+    private int size;   // keeps track of how many requests are in the queue
 
     // Starts with an empty queue
-    public SeatQueue() { head = tail = null; size_ = 0; }
+    public SeatQueue() { head = tail = null; size = 0; }
 
     // Function for quick check to see is the queue empty
     public boolean isEmpty() {
@@ -26,7 +26,7 @@ public class SeatQueue {
             tail.next = newRequestNode;
             tail = newRequestNode;
         }
-        size_++;
+        size++;
     }
 
     // Function to remove and return the
@@ -45,13 +45,13 @@ public class SeatQueue {
         if (head == null) {
             tail = null;
         }
-        size_--;
+        size--;
         return removedRequest;
     }
 
     // Returns the current number of requests in the queue
     public int size() {
-        return size_;
+        return size;
     }
 
     // A function for print the every request

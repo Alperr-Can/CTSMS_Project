@@ -75,7 +75,7 @@ public class TicketList {
             size--;
         } else {
             // Reaching to the end without finding the ID
-            System.out.println("Ticket with ID " + id + " not founded");
+            System.out.println("Ticket with ID " + id + " not found");
         }
 
     }

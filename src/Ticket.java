@@ -3,16 +3,16 @@ public class Ticket {
     private int ticketId;   // unique ID for each ticket
     private String costumerName;   // name of the person who bought the ticket
     private String movieName;   // name of the movie
-    private String seatNumber_;   // seat code like "A21"
-    private String showTime_;   // 24-hour format time like "18:30"
+    private String seatNumber;   // seat code like "A21"
+    private String showTime;   // 24-hour format time like "18:30"
 
     // Constructor
     public Ticket(int ticketId, String customerName, String movieName, String seatNumber, String showTime){
         this.ticketId = ticketId;
         this.costumerName = customerName;
         this.movieName = movieName;
-        this.seatNumber_ = seatNumber;
-        this.showTime_ = showTime;
+        this.seatNumber = seatNumber;
+        this.showTime = showTime;
     }
 
     // Getters
@@ -26,10 +26,10 @@ public class Ticket {
         return this.movieName;
     }
     public String getSeatNumber(){
-        return this.seatNumber_;
+        return this.seatNumber;
     }
     public String getShowTime(){
-        return this.showTime_;
+        return this.showTime;
     }
 
     @Override
@@ -38,8 +38,8 @@ public class Ticket {
                 "Ticket ID: " + ticketId +
                 ", Customer Name: '" + costumerName + '\'' +
                 ", Movie Name: '" + movieName + '\'' +
-                ", Seat Number: '" + seatNumber_ + '\'' +
-                ", Movie Time: '" + showTime_ + '\'' +
+                ", Seat Number: '" + seatNumber + '\'' +
+                ", Movie Time: '" + showTime + '\'' +
                 " }";
     }
 }

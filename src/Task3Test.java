@@ -31,6 +31,6 @@ public class Task3Test {
         System.out.println("\nEmpty stack size: " + emptyStack.size());
         System.out.println("Empty peek: " + emptyStack.peek());
         System.out.println("Empty pop: " + emptyStack.pop());
-        stack.printStack();
+        emptyStack.printStack();
     }
 }
